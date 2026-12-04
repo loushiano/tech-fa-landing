@@ -5,6 +5,22 @@ export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
   modules: ["@nuxtjs/tailwindcss"],
+  runtimeConfig: {
+    public: {
+      chatWidgetAppName:
+        process.env.NUXT_PUBLIC_CHAT_WIDGET_APP_NAME ||
+        process.env.VITE_CHAT_WIDGET_APP_NAME ||
+        "",
+      chatWidgetSecret:
+        process.env.NUXT_PUBLIC_CHAT_WIDGET_SECRET ||
+        process.env.VITE_CHAT_WIDGET_SECRET ||
+        "",
+      chatWidgetOpenApiEndpoint:
+        process.env.NUXT_PUBLIC_CHAT_WIDGET_OPEN_API_ENDPOINT ||
+        process.env.VITE_CHAT_WIDGET_OPEN_API_ENDPOINT ||
+        "",
+    },
+  },
 
   devServer: {
     port: 8000,

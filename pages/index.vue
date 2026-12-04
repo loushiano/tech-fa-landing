@@ -12,6 +12,11 @@
           <nav class="hidden md:flex items-center gap-6">
             <a
               class="text-sm font-medium text-foreground hover:text-primary transition"
+              href="#software-factory"
+              >Software Factory</a
+            >
+            <a
+              class="text-sm font-medium text-foreground hover:text-primary transition"
               href="#solutions"
               >Solutions</a
             >
@@ -89,6 +94,12 @@
         <nav class="flex flex-col p-4 gap-4">
           <a
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
+            href="#software-factory"
+            @click="mobileMenuOpen = false"
+            >Software Factory</a
+          >
+          <a
+            class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             href="#solutions"
             @click="mobileMenuOpen = false"
             >Solutions</a
@@ -145,23 +156,25 @@
             <div class="hero-title flex justify-center">
               <span
                 class="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-2"
-                >AI-Powered Business Automation</span
+                >Your Own AI-Powered Software Factory</span
               >
             </div>
             <h1
               class="hero-title text-center text-foreground font-semibold tracking-[-0.02em] text-[2.25rem] sm:text-[3rem] md:text-[3.5rem] lg:text-[4rem] leading-tight"
             >
-              <span class="inline">We Automate Your Business </span>
-              <span class="inline text-primary">Workflows </span>
-              <span class="inline">Using </span>
-              <span class="inline text-secondary">AI.</span>
+              <span class="inline">We Don't Just Give You a </span>
+              <span class="inline text-primary">Fish. </span>
+              <span class="inline">We Let AI </span>
+              <span class="inline text-secondary">Fish for You.</span>
             </h1>
             <p
               class="hero-subtitle text-center text-lg sm:text-xl text-muted-foreground mt-6 max-w-3xl mx-auto"
             >
-              We specialize in automating business processes and workflows using
-              the newest AI technologies. We implement it for free, you
-              only pay for what you use.
+              Other companies sell you one piece of software, then charge
+              consulting fees every time you need a change. We set up a
+              software factory for your business: we build every tool you
+              need, and from then on, adding or fixing anything costs
+              pennies per task.
             </p>
           </div>
           <div
@@ -183,30 +196,143 @@
                 >
               </div>
               <p class="text-sm text-muted-foreground">
-                Zero upfront cost &middot; Pay only per usage
+                Every tool you need &middot; Pay for tasks, not consulting hours
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Solutions / What We've Automated -->
-      <section id="solutions" class="py-20 bg-base-100">
+      <!-- Teach you to fish -->
+      <section id="teach-to-fish" class="py-20 bg-base-100">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-12" data-animate="fade-up">
+            <div class="text-center mb-12">
               <span
-                class="inline-block px-4 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4"
-                >Our Solutions</span
+                class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
+                >A Different Approach</span
               >
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                AI Assistants We've Built
+                A Fish Feeds You Once. A Factory Keeps Delivering.
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Real AI solutions already automating work for businesses like
-                yours, with many more on the way.
+                Software is never finished. Your business changes, and your
+                tools need to change with it. That's where most companies make
+                their money, and where we save you yours.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div
+                class="bg-background rounded-2xl p-8 border border-base-300"
+              >
+                <p
+                  class="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3"
+                >
+                  Giving you a fish
+                </p>
+                <h3 class="text-2xl font-semibold text-foreground mb-4">
+                  A typical software company
+                </h3>
+                <ul class="space-y-3 text-muted-foreground">
+                  <li class="flex gap-3">
+                    <span class="text-base-500 font-bold" aria-hidden="true">&minus;</span>
+                    Builds one tool, then the project ends
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-base-500 font-bold" aria-hidden="true">&minus;</span>
+                    Every change needs a quote and consulting hours
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-base-500 font-bold" aria-hidden="true">&minus;</span>
+                    Even small fixes come with minimum fees
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-base-500 font-bold" aria-hidden="true">&minus;</span>
+                    You depend on them for every update
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                class="bg-primary-900 text-white rounded-2xl p-8 shadow-lg"
+              >
+                <p
+                  class="text-xs font-semibold uppercase tracking-wider text-secondary-300 mb-3"
+                >
+                  Teaching you to fish
+                </p>
+                <h3 class="text-2xl font-semibold mb-4">
+                  Your Tech FA software factory
+                </h3>
+                <ul class="space-y-3 text-primary-100">
+                  <li class="flex gap-3">
+                    <span class="text-secondary-300 font-bold" aria-hidden="true">+</span>
+                    Every tool you need: analysis, optimization, bookings, AI
+                    automations and more
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-secondary-300 font-bold" aria-hidden="true">+</span>
+                    Ask for any change or fix, and pay pennies per task
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-secondary-300 font-bold" aria-hidden="true">+</span>
+                    No consulting hours, no minimum fees
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="text-secondary-300 font-bold" aria-hidden="true">+</span>
+                    Your tools keep growing with your business
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Software factory slider -->
+      <section id="software-factory" class="py-20 bg-background">
+        <div class="container mx-auto px-4">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+              <span
+                class="inline-block px-4 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4"
+                >Your Software Factory</span
+              >
+              <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
+              >
+                Build Everything. Pay Pennies After.
+              </h2>
+              <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                What a software factory is, what it builds, and what it's worth
+                to your business.
+              </p>
+            </div>
+            <FactorySlider />
+          </div>
+        </div>
+      </section>
+
+      <!-- Solutions: tools the factory has already built -->
+      <section id="solutions" class="py-20 bg-base-100">
+        <div class="container mx-auto px-4">
+          <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+              <span
+                class="inline-block px-4 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4"
+                >Already Built</span
+              >
+              <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
+              >
+                Tools Our Factory Has Built
+              </h2>
+              <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                These AI assistants already run for real businesses. Use one as
+                it is, or as the starting point for a tool shaped around yours.
               </p>
             </div>
 
@@ -214,8 +340,6 @@
               <!-- Solution 1: Email Assistant -->
               <div
                 class="rounded-2xl border-2 border-primary/20 bg-primary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="1"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold"
@@ -303,8 +427,6 @@
               <!-- Solution 2: Inbound Missed Calls AI -->
               <div
                 class="rounded-2xl border-2 border-secondary/20 bg-secondary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="2"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-semibold"
@@ -392,8 +514,6 @@
               <!-- Solution 3: Telegram AI Assistant -->
               <div
                 class="rounded-2xl border-2 border-primary/20 bg-primary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="3"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold"
@@ -468,8 +588,6 @@
               <!-- Solution 4: Google Review AI Assistant -->
               <div
                 class="rounded-2xl border-2 border-secondary/20 bg-secondary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="4"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-semibold"
@@ -543,8 +661,6 @@
               <!-- Solution 5: Instagram Messaging AI Assistant -->
               <div
                 class="rounded-2xl border-2 border-primary/20 bg-primary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="5"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold"
@@ -618,8 +734,6 @@
               <!-- Solution 6: Facebook Marketplace AI Assistant -->
               <div
                 class="rounded-2xl border-2 border-secondary/20 bg-secondary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="6"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-semibold"
@@ -693,8 +807,6 @@
               <!-- Solution 7: Social Media Content Automation -->
               <div
                 class="rounded-2xl border-2 border-primary/20 bg-primary/5 p-8 hover:shadow-lg transition-all duration-300 relative overflow-hidden"
-                data-animate="fade-up"
-                data-animate-delay="7"
               >
                 <div
                   class="absolute top-4 right-4 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold"
@@ -769,8 +881,6 @@
             <!-- More Coming Soon -->
             <div
               class="mt-8 rounded-2xl border-2 border-dashed border-base-300 bg-base-100 p-8 text-center"
-              data-animate="fade-up"
-              data-animate-delay="8"
             >
               <div
                 class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-4 mx-auto"
@@ -791,11 +901,12 @@
                 </svg>
               </div>
               <h3 class="text-xl font-semibold text-foreground mb-2">
-                Many More Coming Soon
+                Don't See What You Need?
               </h3>
               <p class="text-muted-foreground max-w-lg mx-auto">
-                We're building new AI-powered automations every month,
-                from invoice processing to appointment scheduling.
+                That's what the factory is for. Dashboards, bookings, invoice
+                processing, internal tools: if your business needs it, we can
+                build it.
                 <a
                   href="#contact"
                   class="text-primary font-semibold hover:underline"
@@ -811,10 +922,10 @@
       <section id="how-it-works" class="py-20 bg-background">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16" data-animate="fade-up">
+            <div class="text-center mb-16">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-                >Simple Process</span
+                >From First Call to Working Tools</span
               >
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
@@ -822,16 +933,15 @@
                 How It Works
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Getting started is simple. Zero risk, zero upfront investment.
+                We build the tools your business needs, then keep them improving
+                for pennies per task.
               </p>
             </div>
 
             <div class="max-w-3xl mx-auto space-y-0">
-              <!-- Step 1: Reach Out -->
+              <!-- Step 1: Tell us what you need -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
-                data-animate="fade-up"
-                data-animate-delay="1"
               >
                 <div class="flex flex-col items-center">
                   <div
@@ -861,20 +971,18 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    You Reach Out
+                    Tell Us What You Need
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    Send us a message or book a call. Tell us about your
-                    business and the manual processes that are slowing you down.
+                    Send us a message or book a call. Tell us how your business
+                    runs, the tools you use, and the tools you wish you had.
                   </p>
                 </div>
               </div>
 
-              <!-- Step 2: We Analyze -->
+              <!-- Step 2: Find where to save and grow -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
-                data-animate="fade-up"
-                data-animate-delay="2"
               >
                 <div class="flex flex-col items-center">
                   <div
@@ -904,21 +1012,19 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    We Analyze Your Needs
+                    We Find Where to Save and Grow
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    We study your workflows, identify bottlenecks, and figure
-                    out exactly where AI and automation can save you the most
-                    time and money.
+                    We look at where time and money go, and agree with you what
+                    to build first: the tools that will cut the most cost or
+                    bring in the most business.
                   </p>
                 </div>
               </div>
 
-              <!-- Step 3: We Implement Free -->
+              <!-- Step 3: We build your tools -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
-                data-animate="fade-up"
-                data-animate-delay="3"
               >
                 <div class="flex flex-col items-center">
                   <div
@@ -948,21 +1054,19 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    We Build &amp; Deploy for Free
+                    We Build Your Tools
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    We design, build, and deploy your custom AI automation at no
-                    cost. You don't pay a cent until the solution is live and
-                    working.
+                    Dashboards, bookings, AI automations, websites, internal
+                    tools: we build what fits the way you work, not a generic
+                    product you have to work around.
                   </p>
                 </div>
               </div>
 
-              <!-- Step 4: Pay Per Usage -->
+              <!-- Step 4: Keep improving for pennies -->
               <div
                 class="relative flex gap-6 md:gap-8"
-                data-animate="fade-up"
-                data-animate-delay="4"
               >
                 <div class="flex flex-col items-center">
                   <div
@@ -991,23 +1095,23 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    You Pay Only Per Usage
+                    Keep Improving for Pennies
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    No subscriptions, no surprises. You only pay based on how
-                    much the automation runs. The more value it delivers, the
-                    more you save.
+                    Need a new report, a fix, or another automation? Just ask.
+                    Each task costs pennies, not consulting hours, so your tools
+                    keep growing with your business.
                   </p>
                 </div>
               </div>
             </div>
 
-            <div class="text-center mt-16" data-animate="fade-up">
+            <div class="text-center mt-16">
               <a
                 href="#contact"
                 class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-content font-semibold hover:bg-primary-focus transition-colors"
               >
-                Start Your Free Automation
+                Tell Us What You Need
               </a>
             </div>
           </div>
@@ -1018,7 +1122,7 @@
       <section id="why-us" class="py-20 bg-base-100">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
-            <div class="text-center" data-animate="fade-up">
+            <div class="text-center">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
                 >Why Tech FA</span
@@ -1031,17 +1135,15 @@
               <p
                 class="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
               >
-                We take the risk so you don't have to. Free implementation,
-                pay-per-use pricing, and cutting-edge AI.
+                Other companies hand you a fish. We give you a software factory
+                that keeps building for you.
               </p>
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              <!-- Card 1: Zero Upfront Cost -->
+              <!-- Card 1: Every tool you need -->
               <div
                 class="bg-background rounded-2xl p-8 border border-base-300 hover:shadow-lg transition-all duration-300"
-                data-animate="fade-up"
-                data-animate-delay="1"
               >
                 <div
                   class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6"
@@ -1057,25 +1159,23 @@
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"
+                      d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"
                     />
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  Zero Upfront Cost
+                  Every Tool You Need
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  We build and deploy your AI automation completely free. No
-                  setup fees, no development charges. You only pay when the
-                  automation is live and delivering results.
+                  Analysis, optimization, bookings, AI automations, websites and
+                  internal tools, all from one partner instead of a stack of
+                  subscriptions that don't talk to each other.
                 </p>
               </div>
 
-              <!-- Card 2: Pay Per Usage -->
+              <!-- Card 2: Changes cost pennies -->
               <div
                 class="bg-background rounded-2xl p-8 border border-base-300 hover:shadow-lg transition-all duration-300"
-                data-animate="fade-up"
-                data-animate-delay="2"
               >
                 <div
                   class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center mb-6"
@@ -1091,25 +1191,23 @@
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"
+                      d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"
                     />
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  Pay Only for What You Use
+                  Changes Cost Pennies
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  No monthly subscriptions or hidden fees. Our usage-based
-                  pricing means you pay proportionally to the value delivered.
-                  If it doesn't run, you don't pay.
+                  Most companies make their money on every change after launch.
+                  With us, adding or fixing something costs pennies per task,
+                  not consulting hours and minimum fees.
                 </p>
               </div>
 
               <!-- Card 3: Cutting-Edge AI -->
               <div
                 class="bg-background rounded-2xl p-8 border border-base-300 hover:shadow-lg transition-all duration-300"
-                data-animate="fade-up"
-                data-animate-delay="3"
               >
                 <div
                   class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6"
@@ -1133,17 +1231,15 @@
                   Newest AI Technologies
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  We use the latest in AI and machine learning to build
-                  solutions that are smarter, faster, and more reliable. Your
-                  business stays ahead of the curve.
+                  AI does the heavy lifting in how we build and maintain your
+                  tools. That's why changes are fast and cheap, and why your
+                  tools keep up as the technology moves.
                 </p>
               </div>
 
               <!-- Card 4: Tailored to You -->
               <div
                 class="bg-background rounded-2xl p-8 border border-base-300 hover:shadow-lg transition-all duration-300"
-                data-animate="fade-up"
-                data-animate-delay="4"
               >
                 <div
                   class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center mb-6"
@@ -1167,9 +1263,9 @@
                   Tailored to Your Business
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  No cookie-cutter templates. Every automation we build is
-                  custom-designed for your specific workflows, tools, and team.
-                  It fits like a glove.
+                  No generic software you have to work around. Every tool is
+                  built for your workflows, your customers and your team, and
+                  changes whenever your business does.
                 </p>
               </div>
             </div>
@@ -1181,7 +1277,7 @@
       <section class="py-20 bg-background">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-12" data-animate="fade-up">
+            <div class="text-center mb-12">
               <span
                 class="inline-block px-4 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4"
                 >Testimonials</span
@@ -1199,8 +1295,6 @@
             <div class="grid md:grid-cols-2 gap-8">
               <div
                 class="bg-base-100 rounded-2xl p-8 border border-base-300 shadow-sm"
-                data-animate="fade-up"
-                data-animate-delay="1"
               >
                 <div class="flex items-center gap-1 mb-4">
                   <svg
@@ -1240,8 +1334,6 @@
 
               <div
                 class="bg-base-100 rounded-2xl p-8 border border-base-300 shadow-sm"
-                data-animate="fade-up"
-                data-animate-delay="2"
               >
                 <div class="flex items-center gap-1 mb-4">
                   <svg
@@ -1287,7 +1379,7 @@
       <section id="blog" class="py-20 bg-base-100">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-12" data-animate="fade-up">
+            <div class="text-center mb-12">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
                 >Our Blog</span
@@ -1305,11 +1397,10 @@
 
             <div class="grid md:grid-cols-3 gap-8">
               <NuxtLink
-                v-for="post in blogPosts"
+                v-for="(post, i) in visibleBlogPosts"
                 :key="post.slug"
                 :to="`/blog/${post.slug}`"
                 class="group bg-background rounded-2xl border border-base-300 overflow-hidden hover:shadow-lg transition-all duration-300"
-                data-animate="fade-up"
               >
                 <div
                   class="h-48 relative overflow-hidden"
@@ -1350,7 +1441,20 @@
               </NuxtLink>
             </div>
 
-            <div class="text-center mt-12" data-animate="fade-up">
+            <div
+              v-if="hiddenBlogPostCount > 0"
+              class="text-center mt-10"
+            >
+              <button
+                type="button"
+                class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-content font-semibold hover:bg-primary-focus transition-colors"
+                @click="showAllBlogPosts = true"
+              >
+                Show More ({{ hiddenBlogPostCount }})
+              </button>
+            </div>
+
+            <div class="text-center mt-12">
               <NuxtLink
                 to="/blogs"
                 class="inline-flex items-center justify-center px-8 py-3 rounded-full border-2 border-primary text-primary font-semibold hover:bg-primary/5 transition-colors"
@@ -1387,7 +1491,7 @@
           class="absolute bottom-0 left-0 w-80 h-80 bg-secondary/5 rounded-full blur-3xl"
         ></div>
         <div class="container mx-auto px-4 relative z-10">
-          <div class="text-center mb-12" data-animate="fade-up">
+          <div class="text-center mb-12">
             <span
               class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
               >Contact Us</span
@@ -1405,8 +1509,6 @@
           >
             <div
               class="flex flex-col justify-center"
-              data-animate="fade-up"
-              data-animate-delay="1"
             >
               <div class="space-y-6">
                 <div
@@ -1523,7 +1625,7 @@
                 </div>
               </div>
             </div>
-            <div data-animate="fade-up" data-animate-delay="2">
+            <div>
               <div
                 class="bg-base-100 p-8 rounded-2xl border border-base-300"
               >
@@ -1722,7 +1824,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from "vue";
+import { ref, computed, onMounted } from "vue";
 
 useSeoMeta({
   title: "Tech FA | AI-Powered Business Workflow Automation",
@@ -1844,6 +1946,20 @@ const blogPosts = ref([
   },
 ]);
 
+const BLOG_PREVIEW_LIMIT = 10;
+const showAllBlogPosts = ref(false);
+const visibleBlogPosts = computed(() =>
+  showAllBlogPosts.value
+    ? blogPosts.value
+    : blogPosts.value.slice(0, BLOG_PREVIEW_LIMIT),
+);
+const hiddenBlogPostCount = computed(() =>
+  showAllBlogPosts.value
+    ? 0
+    : Math.max(0, blogPosts.value.length - BLOG_PREVIEW_LIMIT),
+);
+
+
 const handleSubmit = async () => {
   try {
     isSubmitting.value = true;
@@ -1897,102 +2013,36 @@ onMounted(() => {
     });
   });
 
-  const observerOptions = {
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px",
+
+ 
+
+  const initializeChatWidget = () => {
+    if (!window.TechFAChatWidget?.init) return;
+
+    window.TechFAChatWidget.init({
+      appName: process.env.CHAT_WIDGET_APP_NAME,
+      secret: process.env.CHAT_WIDGET_SECRET,
+    });
   };
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
+  const existingScript = document.querySelector(
+    'script[src="/chat-widget.js"]',
+  );
 
-  document.querySelectorAll("[data-animate]").forEach((el) => {
-    observer.observe(el);
-  });
+  if (existingScript) {
+    initializeChatWidget();
+    return;
+  }
+
+  const script = document.createElement("script");
+  script.src = "/chat-widget.js";
+  script.async = true;
+  script.onload = initializeChatWidget;
+  document.body.appendChild(script);
 });
 </script>
 
 <style scoped>
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero-title {
-  animation: fadeInUp 0.8s ease-out 0.2s both;
-}
-
-.hero-subtitle {
-  animation: fadeInUp 0.8s ease-out 0.4s both;
-}
-
-.hero-buttons {
-  animation: fadeInUp 0.8s ease-out 0.6s both;
-}
-
-[data-animate] {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-
-[data-animate="fade-up"] {
-  transform: translateY(30px);
-}
-
-[data-animate="fade-in"] {
-  transform: translateY(0);
-}
-
-[data-animate="slide-left"] {
-  transform: translateX(-30px);
-}
-
-[data-animate="slide-right"] {
-  transform: translateX(30px);
-}
-
-[data-animate].is-visible {
-  opacity: 1;
-  transform: translateY(0) translateX(0);
-}
-
-[data-animate-delay="1"] {
-  transition-delay: 0.1s;
-}
-[data-animate-delay="2"] {
-  transition-delay: 0.2s;
-}
-[data-animate-delay="3"] {
-  transition-delay: 0.3s;
-}
-[data-animate-delay="4"] {
-  transition-delay: 0.4s;
-}
-[data-animate-delay="5"] {
-  transition-delay: 0.5s;
-}
-[data-animate-delay="6"] {
-  transition-delay: 0.6s;
-}
-[data-animate-delay="7"] {
-  transition-delay: 0.7s;
-}
-[data-animate-delay="8"] {
-  transition-delay: 0.8s;
-}
-
 .line-clamp-2 {
   display: -webkit-box;
   line-clamp: 2;
