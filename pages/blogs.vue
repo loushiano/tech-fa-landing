@@ -2,7 +2,7 @@
   <div class="bg-background min-h-screen">
     <!-- Header -->
     <header
-      class="fixed top-0 left-0 w-full z-50 border-b border-base-300 backdrop-blur bg-background/80 shadow-sm"
+      class="fixed top-0 left-0 w-full z-50 border-b border-base-300 backdrop-blur bg-background/80"
     >
       <div class="container flex h-16 items-center justify-between px-4">
         <div class="flex items-center gap-6">
@@ -39,9 +39,9 @@
         </div>
         <div class="hidden md:flex items-center gap-4">
           <NuxtLink
-            class="inline-flex items-center justify-center whitespace-nowrap transition-colors bg-primary text-primary-content shadow-sm hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
+            class="inline-flex items-center justify-center whitespace-nowrap transition-colors bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
             to="/#contact"
-            >Get Started Free</NuxtLink
+            >Work with me</NuxtLink
           >
         </div>
         <button
@@ -118,10 +118,10 @@
             >Contact</NuxtLink
           >
           <NuxtLink
-            class="inline-flex items-center justify-center bg-primary text-primary-content shadow-sm hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
+            class="inline-flex items-center justify-center bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
             to="/#contact"
             @click="mobileMenuOpen = false"
-            >Get Started Free</NuxtLink
+            >Work with me</NuxtLink
           >
         </nav>
       </div>
@@ -156,14 +156,15 @@
       <div class="container mx-auto px-4">
         <div class="max-w-5xl mx-auto">
           <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
-            <NuxtLink
+            <component
+              :is="blog.available ? 'a' : 'div'"
               v-for="blog in blogs"
               :key="blog.slug"
-              :to="blog.available ? `/blog/${blog.slug}` : undefined"
+              :href="blog.available ? `/blog/${blog.slug}` : undefined"
               :class="[
                 'group rounded-2xl border border-base-300 overflow-hidden transition-all duration-300',
                 blog.available
-                  ? 'bg-background hover:shadow-lg cursor-pointer'
+                  ? 'bg-background cursor-pointer'
                   : 'bg-base-100 opacity-80 cursor-default',
               ]"
             >
@@ -258,7 +259,7 @@
                   >
                 </div>
               </div>
-            </NuxtLink>
+            </component>
           </div>
 
           <!-- Newsletter Signup -->
@@ -327,8 +328,8 @@
             <p
               class="text-sm text-muted-foreground leading-relaxed max-w-md"
             >
-              We automate your business workflows using the newest AI
-              technologies. Free implementation, pay only per usage.
+              Ali Fawaz builds software with the newest AI technologies.
+              Pricing is custom, based on your budget.
             </p>
           </div>
 
@@ -388,9 +389,14 @@
           <div
             class="flex flex-col md:flex-row justify-between items-center"
           >
-            <p class="text-sm mb-4 md:mb-0 text-muted-foreground">
-              &copy; 2026 Tech FA. All rights reserved.
-            </p>
+            <div class="mb-4 md:mb-0">
+              <p class="text-sm text-muted-foreground">
+                &copy; 2026 Afawaz Technologies Inc. All rights reserved.
+              </p>
+              <p class="text-xs text-muted-foreground mt-1">
+                Tech FA is a trade name of Afawaz Technologies Inc.
+              </p>
+            </div>
             <div class="flex space-x-4">
               <a
                 href="#"
@@ -417,7 +423,7 @@
 </template>
 
 <script setup>
-import { ref } from "vue";
+import { computed, ref } from "vue";
 
 useSeoMeta({
   title: "Blog | Tech FA - AI & Business Automation Insights",
@@ -444,44 +450,9 @@ useHead({
 
 const mobileMenuOpen = ref(false);
 
-const blogs = ref([
-  {
-    slug: "benefits-of-ai-automation-for-restaurants",
-    title: "How AI Automation Helps Restaurants Serve Guests Faster",
-    excerpt:
-      "See how AI call, email, review, and social messaging assistants help restaurants capture reservations, answer guests, and protect their reputation.",
-    date: "April 29, 2026",
-    category: "Industry Solutions",
-    icon: "🍽️",
-    gradient: "bg-gradient-to-br from-rose-500 to-orange-600",
-    image: null,
-    available: true,
-  },
-  {
-    slug: "benefits-of-ai-automation-for-mechanics",
-    title: "How AI Automation Helps Mechanics Book More Repair Jobs",
-    excerpt:
-      "Learn how auto shops can use AI assistants to answer missed calls, qualify repair requests, respond to reviews, and turn messages into appointments.",
-    date: "April 29, 2026",
-    category: "Industry Solutions",
-    icon: "🔧",
-    gradient: "bg-gradient-to-br from-slate-600 to-blue-700",
-    image: null,
-    available: true,
-  },
-  {
-    slug: "smart-software-solutions-backbone-modern-business",
-    title:
-      "Why Smart Software Solutions Are the Backbone of Modern Business",
-    excerpt:
-      "Real problems companies face every day, slow workflows, costly errors, and disconnected systems. Here's how smart software changes everything.",
-    date: "January 11, 2025",
-    category: "AI & Automation",
-    icon: "🧠",
-    gradient: "bg-gradient-to-br from-blue-500 to-purple-600",
-    image: "/blog-1.png",
-    available: true,
-  },
+const publishedBlogs = usePublishedBlogs();
+
+const comingSoonBlogs = [
   {
     slug: "turning-data-into-actionable-business-intelligence",
     title: "Turning Data Into Actionable Business Intelligence",
@@ -506,7 +477,16 @@ const blogs = ref([
     image: null,
     available: false,
   },
-]);
+];
+
+const blogs = computed(() => {
+  const published = publishedBlogs.value || [];
+  const taken = new Set(published.map((post) => post.slug));
+  return [
+    ...published,
+    ...comingSoonBlogs.filter((post) => !taken.has(post.slug)),
+  ];
+});
 
 const subscriptionEmail = ref("");
 const isSubscribing = ref(false);

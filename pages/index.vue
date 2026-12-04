@@ -2,12 +2,12 @@
   <main>
     <!-- Header -->
     <header
-      class="fixed top-0 left-0 w-full z-50 border-b border-base-300 backdrop-blur bg-background/80 shadow-sm"
+      class="fixed top-0 left-0 w-full z-50 border-b border-base-300/80 backdrop-blur-xl bg-background/70"
     >
-      <div class="container flex h-16 items-center justify-between px-4">
+      <div class="container flex h-12 items-center justify-between px-4">
         <div class="flex items-center gap-6">
           <a aria-label="Homepage" class="flex items-center gap-2" href="/">
-            <img src="/tech-fa-full.png" class="h-14" alt="Tech FA" />
+            <img src="/tech-fa-full.png" class="h-8 w-auto" alt="Tech FA logo" width="723" height="250" />
           </a>
           <nav class="hidden md:flex items-center gap-6">
             <a
@@ -28,7 +28,7 @@
             <a
               class="text-sm font-medium text-foreground hover:text-primary transition"
               href="#why-us"
-              >Why Us</a
+              >Why me</a
             >
             <NuxtLink
               class="text-sm font-medium text-foreground hover:text-primary transition"
@@ -44,9 +44,9 @@
         </div>
         <div class="hidden md:flex items-center gap-4">
           <a
-            class="inline-flex items-center justify-center whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring bg-primary text-primary-content shadow-sm hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
+            class="inline-flex items-center justify-center whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
             href="#contact"
-            >Get Started Free</a
+            >Work with me</a
           >
         </div>
         <button
@@ -114,7 +114,7 @@
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             href="#why-us"
             @click="mobileMenuOpen = false"
-            >Why Us</a
+            >Why me</a
           >
           <NuxtLink
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
@@ -129,10 +129,10 @@
             >Contact</a
           >
           <a
-            class="inline-flex items-center justify-center bg-primary text-primary-content shadow-sm hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
+            class="inline-flex items-center justify-center bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
             href="#contact"
             @click="mobileMenuOpen = false"
-            >Get Started Free</a
+            >Work with me</a
           >
         </nav>
       </div>
@@ -151,7 +151,7 @@
           class="flex flex-col items-center pt-24 sm:pt-28 md:pt-32 lg:pt-40 pb-16 sm:pb-20 md:pb-24 relative z-10"
         >
           <div
-            class="flex w-full max-w-5xl flex-col space-y-6 overflow-hidden pt-8 px-4"
+            class="grid w-full max-w-6xl items-center gap-10 px-4 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14"
           >
             <div class="hero-title flex justify-center">
               <span
@@ -455,7 +455,7 @@
                   AI Inbound Call Assistant
                 </h3>
                 <p class="text-muted-foreground mb-4">
-                  Never miss a business opportunity again. Our AI answers your
+                  Never miss a business opportunity again. It answers
                   inbound calls when you can't, handles inquiries, and captures
                   every lead.
                 </p>
@@ -910,7 +910,7 @@
                 <a
                   href="#contact"
                   class="text-primary font-semibold hover:underline"
-                  >Tell us what you need.</a
+                  >Tell me what you need.</a
                 >
               </p>
             </div>
@@ -919,7 +919,7 @@
       </section>
 
       <!-- How It Works -->
-      <section id="how-it-works" class="py-20 bg-background">
+      <section id="how-it-works" class="py-24 bg-background">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
             <div class="text-center mb-16">
@@ -928,9 +928,9 @@
                 >From First Call to Working Tools</span
               >
               <h2
-                class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
+                class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-[-0.022em] text-foreground mb-4"
               >
-                How It Works
+                How it works
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
                 We build the tools your business needs, then keep them improving
@@ -945,7 +945,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
+                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
                   >
                     1
                   </div>
@@ -986,7 +986,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
+                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
                   >
                     2
                   </div>
@@ -1028,7 +1028,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
+                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
                   >
                     3
                   </div>
@@ -1070,7 +1070,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="w-14 h-14 rounded-full bg-secondary text-secondary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
+                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
                   >
                     4
                   </div>
@@ -1102,7 +1102,8 @@
                     Each task costs pennies, not consulting hours, so your tools
                     keep growing with your business.
                   </p>
-                </div>
+                </li>
+              </ol>
               </div>
             </div>
 
@@ -1125,12 +1126,12 @@
             <div class="text-center">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-                >Why Tech FA</span
+                >Why work with me</span
               >
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                Why Businesses Choose Us
+                Why companies bring me in
               </h2>
               <p
                 class="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
@@ -1228,7 +1229,7 @@
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  Newest AI Technologies
+                  One person, a whole team's work
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   AI does the heavy lifting in how we build and maintain your
@@ -1260,7 +1261,7 @@
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  Tailored to Your Business
+                  Higher performance, then automation
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   No generic software you have to work around. Every tool is
@@ -1285,10 +1286,10 @@
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                What Our Clients Say
+                What changes when the systems are live
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Real results from real businesses we've helped automate.
+                Two businesses I have worked with, in their own words.
               </p>
             </div>
 
@@ -1312,7 +1313,7 @@
                 <blockquote
                   class="text-foreground text-lg leading-relaxed mb-6"
                 >
-                  "Tech FA connected our scheduling, billing, and payroll
+                  "Ali Fawaz connected our scheduling, billing, and payroll
                   systems in weeks. What used to take our team hours of manual
                   data entry now happens automatically. We've saved over 20
                   hours per week and virtually eliminated billing errors."
@@ -1351,7 +1352,7 @@
                 <blockquote
                   class="text-foreground text-lg leading-relaxed mb-6"
                 >
-                  "The AI automation Tech FA built for us transformed how we
+                  "The AI automation Ali Fawaz built for us transformed how we
                   process documents. What used to require three people reviewing
                   reports now happens instantly with higher accuracy. It's been a
                   game-changer for our operations."
@@ -1382,7 +1383,7 @@
             <div class="text-center mb-12">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-                >Our Blog</span
+                >Notes</span
               >
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
@@ -1390,8 +1391,8 @@
                 Latest Insights
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                AI trends, automation strategies, and practical advice for
-                modern businesses.
+                Notes on the newest AI technologies, automation, and putting software into a
+                working business.
               </p>
             </div>
 
@@ -1438,7 +1439,7 @@
                     {{ post.excerpt }}
                   </p>
                 </div>
-              </NuxtLink>
+              </component>
             </div>
 
             <div
@@ -1457,7 +1458,7 @@
             <div class="text-center mt-12">
               <NuxtLink
                 to="/blogs"
-                class="inline-flex items-center justify-center px-8 py-3 rounded-full border-2 border-primary text-primary font-semibold hover:bg-primary/5 transition-colors"
+                class="inline-flex items-center justify-center px-8 py-3 rounded-full border border-primary text-primary font-semibold hover:bg-primary/5 transition-colors"
               >
                 View All Posts
                 <svg
@@ -1494,14 +1495,14 @@
           <div class="text-center mb-12">
             <span
               class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-              >Contact Us</span
+                >Talk to Ali</span
             >
             <h2 class="text-4xl font-bold text-foreground mb-4">
-              Let's Automate Your Workflows
+              Tell me where performance is stuck
             </h2>
             <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Ready to eliminate manual work and let AI handle the heavy
-              lifting? Reach out and we'll analyze your needs for free.
+              Describe the work and your budget. I will tell you where software and the newest AI technologies
+              can raise performance.
             </p>
           </div>
           <div
@@ -1520,7 +1521,7 @@
                     <i class="fa-solid fa-envelope text-white text-xl"></i>
                   </div>
                   <div>
-                    <h4 class="font-semibold text-foreground">Email Us</h4>
+                    <h4 class="font-semibold text-foreground">Email me</h4>
                     <p class="text-primary">ali@tech-fa.ca</p>
                   </div>
                 </div>
@@ -1538,7 +1539,7 @@
                       Schedule a Call
                     </h4>
                     <p class="text-muted-foreground">
-                      Book a free consultation
+                      Tell me your budget
                     </p>
                   </div>
                 </div>
@@ -1561,7 +1562,7 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >Free implementation</span
+                      >Custom pricing, based on your budget</span
                     >
                   </div>
                   <div class="flex items-center gap-3 mb-2">
@@ -1579,7 +1580,7 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >Pay only per usage</span
+                      >I will not leave you hanging</span
                     >
                   </div>
                   <div class="flex items-center gap-3">
@@ -1597,30 +1598,24 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >No long-term contracts</span
+                      >I teach you to monitor and maintain it</span
                     >
                   </div>
                 </div>
               </div>
               <div class="mt-8">
                 <p class="mb-4 text-muted-foreground font-medium">
-                  Follow us on social media
+                  Find me on LinkedIn
                 </p>
                 <div class="flex space-x-3">
                   <a
                     href="https://www.linkedin.com/company/tech-fa"
                     class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-primary-focus cursor-pointer transition-all duration-300"
                     target="_blank"
-                    aria-label="LinkedIn"
+                    rel="noopener noreferrer"
+                    aria-label="Ali Fawaz on LinkedIn"
                   >
                     <i class="fa-brands fa-linkedin-in text-lg"></i>
-                  </a>
-                  <a
-                    href="#"
-                    class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-primary-focus cursor-pointer transition-all duration-300"
-                    aria-label="Twitter"
-                  >
-                    <i class="fa-brands fa-twitter text-lg"></i>
                   </a>
                 </div>
               </div>
@@ -1630,7 +1625,7 @@
                 class="bg-base-100 p-8 rounded-2xl border border-base-300"
               >
                 <h3 class="text-2xl font-semibold mb-6 text-foreground">
-                  Send Us a Message
+                  Send me a message
                 </h3>
                 <form @submit.prevent="handleSubmit" class="space-y-4">
                   <div class="mb-4">
@@ -1688,7 +1683,7 @@
                       rows="4"
                       v-model="form.message"
                       class="w-full p-4 bg-background border border-base-300 rounded-xl text-foreground placeholder:text-muted-foreground focus:ring-2 focus:ring-primary focus:border-primary transition-all duration-300"
-                      placeholder="Tell us about the workflows you'd like to automate"
+                      placeholder="Tell me about the work you want software or the newest AI technologies to take on"
                       required
                     ></textarea>
                   </div>
@@ -1707,7 +1702,7 @@
                   </div>
                   <button
                     type="submit"
-                    class="w-full bg-primary hover:bg-primary-focus text-primary-content py-4 px-6 rounded-xl transition-all duration-300 font-semibold shadow-lg hover:shadow-xl"
+                    class="w-full bg-primary hover:bg-primary-focus text-primary-content py-4 px-6 rounded-xl transition-all duration-300 font-semibold"
                     :disabled="isSubmitting"
                   >
                     {{ isSubmitting ? "Sending..." : "Send Message" }}
@@ -1728,19 +1723,27 @@
           <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div class="md:col-span-2">
               <div class="flex items-center gap-3 mb-4">
-                <img src="/tech-fa-full.png" class="h-14" alt="Tech FA" />
+                <img src="/tech-fa-full.png" class="h-14 w-auto" alt="Tech FA logo" width="723" height="250" />
               </div>
               <p
                 class="text-sm text-muted-foreground leading-relaxed max-w-md"
               >
-                We automate your business workflows using the newest AI
-                technologies. Free implementation, pay only per usage.
+                Ali Fawaz is one person, not a company, who can do the work a
+                whole team used to do. 10 years building software, 3 years
+                integrating the newest AI technologies.
               </p>
             </div>
 
             <div>
               <h4 class="text-foreground font-semibold mb-4">Quick Links</h4>
               <ul class="space-y-2">
+                <li>
+                  <a
+                    href="#about"
+                    class="text-muted-foreground hover:text-primary transition"
+                    >About</a
+                  >
+                </li>
                 <li>
                   <a
                     href="#solutions"
@@ -1759,7 +1762,7 @@
                   <a
                     href="#why-us"
                     class="text-muted-foreground hover:text-primary transition"
-                    >Why Us</a
+                    >Why me</a
                   >
                 </li>
                 <li>
@@ -1794,22 +1797,21 @@
             <div
               class="flex flex-col md:flex-row justify-between items-center"
             >
-              <p class="text-sm mb-4 md:mb-0 text-muted-foreground">
-                &copy; 2026 Tech FA. All rights reserved.
-              </p>
+              <div class="mb-4 md:mb-0">
+                <p class="text-sm text-muted-foreground">
+                  &copy; 2026 Afawaz Technologies Inc. All rights reserved.
+                </p>
+                <p class="text-xs text-muted-foreground mt-1">
+                  Tech FA is a trade name of Afawaz Technologies Inc.
+                </p>
+              </div>
               <div class="flex space-x-4">
-                <a
-                  href="#"
-                  class="w-10 h-10 bg-base-200 hover:bg-primary rounded-lg flex items-center justify-center transition-all duration-300"
-                  aria-label="Twitter"
-                  ><i
-                    class="fab fa-twitter text-muted-foreground hover:text-primary-content"
-                  ></i
-                ></a>
                 <a
                   href="https://www.linkedin.com/company/tech-fa"
                   class="w-10 h-10 bg-base-200 hover:bg-primary rounded-lg flex items-center justify-center transition-all duration-300"
-                  aria-label="LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Ali Fawaz on LinkedIn"
                   ><i
                     class="fab fa-linkedin text-muted-foreground hover:text-primary-content"
                   ></i
@@ -1827,52 +1829,82 @@
 import { ref, computed, onMounted } from "vue";
 
 useSeoMeta({
-  title: "Tech FA | AI-Powered Business Workflow Automation",
-  ogTitle: "Tech FA | AI-Powered Business Workflow Automation",
+  title: "Ali Fawaz | Software Engineering Arm for Businesses",
+  ogTitle: "Ali Fawaz | Software Engineering Arm for Businesses",
   description:
-    "We automate your business processes and workflows using the newest AI technologies. Free implementation — you only pay per usage. AI email, call, Telegram, Google review, Instagram, Facebook Marketplace, and social media assistants.",
+    "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
   ogDescription:
-    "We automate your business processes and workflows using the newest AI technologies. Free implementation — you only pay per usage.",
-  ogImage: "/tech-fa-full.png",
+    "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
+  ogImage: "https://tech-fa.ca/ali-fawaz.jpg",
+  ogImageAlt: "Portrait of Ali Fawaz, software engineer",
   ogUrl: "https://tech-fa.ca",
-  ogType: "website",
-  ogSiteName: "Tech FA",
+  ogType: "profile",
+  ogSiteName: "Ali Fawaz",
   twitterCard: "summary_large_image",
-  twitterTitle: "Tech FA | AI-Powered Business Workflow Automation",
+  twitterTitle: "Ali Fawaz | Software Engineering Arm for Businesses",
   twitterDescription:
-    "We automate your business workflows with AI assistants for email, calls, messaging, reviews, and social media.",
+    "One person, not a company, who can do the work a whole team used to do.",
   robots: "index, follow",
+  author: "Ali Fawaz",
 });
 
 useHead({
   htmlAttrs: { lang: "en" },
-  link: [{ rel: "canonical", href: "https://tech-fa.ca" }],
+  link: [{ rel: "canonical", href: "https://tech-fa.ca/" }],
   script: [
     {
       type: "application/ld+json",
       innerHTML: JSON.stringify({
         "@context": "https://schema.org",
-        "@type": "Organization",
-        name: "Tech FA",
-        url: "https://tech-fa.ca",
-        logo: "https://tech-fa.ca/tech-fa-full.png",
-        description:
-          "We automate your business processes and workflows using the newest AI technologies. Free implementation — you only pay per usage.",
-        contactPoint: {
-          "@type": "ContactPoint",
-          email: "ali@tech-fa.ca",
-          contactType: "sales",
-        },
-        sameAs: ["https://www.linkedin.com/company/tech-fa"],
-      }),
-    },
-    {
-      type: "application/ld+json",
-      innerHTML: JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        name: "Tech FA",
-        url: "https://tech-fa.ca",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://tech-fa.ca/#ali-fawaz",
+            name: "Ali Fawaz",
+            givenName: "Ali",
+            familyName: "Fawaz",
+            url: "https://tech-fa.ca/",
+            image: "https://tech-fa.ca/ali-fawaz.jpg",
+            jobTitle: "Software Engineer",
+            email: "ali@tech-fa.ca",
+            description:
+              "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. He has 10 years of building software and 3 years of integrating AI systems, and he works as a software engineering arm for businesses.",
+            knowsAbout: [
+              "Software engineering",
+              "AI systems integration",
+              "Newest AI technologies",
+              "Business automation",
+              "Workflow automation",
+            ],
+            worksFor: { "@id": "https://tech-fa.ca/#organization" },
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://tech-fa.ca/#organization",
+            name: "Tech FA",
+            legalName: "Afawaz Technologies Inc.",
+            url: "https://tech-fa.ca/",
+            email: "ali@tech-fa.ca",
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://tech-fa.ca/#webpage",
+            url: "https://tech-fa.ca/",
+            name: "Ali Fawaz | Software Engineering Arm for Businesses",
+            dateModified: "2026-10-13",
+            inLanguage: "en",
+            mainEntity: { "@id": "https://tech-fa.ca/#ali-fawaz" },
+            about: { "@id": "https://tech-fa.ca/#ali-fawaz" },
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://tech-fa.ca/#website",
+            name: "Ali Fawaz",
+            url: "https://tech-fa.ca/",
+            publisher: { "@id": "https://tech-fa.ca/#ali-fawaz" },
+            copyrightHolder: { "@id": "https://tech-fa.ca/#organization" },
+          },
+        ],
       }),
     },
   ],
@@ -1892,38 +1924,9 @@ const submitStatus = ref({
   message: "",
 });
 
-const blogPosts = ref([
-  {
-    slug: "benefits-of-ai-automation-for-restaurants",
-    title: "How AI Automation Helps Restaurants Serve Guests Faster",
-    excerpt:
-      "See how AI call, email, review, and social messaging assistants help restaurants capture reservations, answer guests, and protect their reputation.",
-    date: "Apr 29, 2026",
-    category: "Industry Solutions",
-    icon: "🍽️",
-    gradient: "bg-gradient-to-br from-rose-500 to-orange-600",
-  },
-  {
-    slug: "benefits-of-ai-automation-for-mechanics",
-    title: "How AI Automation Helps Mechanics Book More Repair Jobs",
-    excerpt:
-      "Learn how auto shops can use AI assistants to answer missed calls, qualify repair requests, respond to reviews, and turn messages into appointments.",
-    date: "Apr 29, 2026",
-    category: "Industry Solutions",
-    icon: "🔧",
-    gradient: "bg-gradient-to-br from-slate-600 to-blue-700",
-  },
-  {
-    slug: "smart-software-solutions-backbone-modern-business",
-    title:
-      "Why Smart Software Solutions Are the Backbone of Modern Business",
-    excerpt:
-      "Real problems companies face every day — slow workflows, costly errors, and disconnected systems.",
-    date: "Jan 11, 2025",
-    category: "AI & Automation",
-    icon: "🧠",
-    gradient: "bg-gradient-to-br from-blue-500 to-purple-600",
-  },
+const publishedBlogs = usePublishedBlogs();
+
+const comingSoonPosts = [
   {
     slug: "turning-data-into-actionable-business-intelligence",
     title: "Turning Data Into Actionable Business Intelligence",
@@ -1933,6 +1936,7 @@ const blogPosts = ref([
     category: "Analytics",
     icon: "📊",
     gradient: "bg-gradient-to-br from-green-500 to-teal-600",
+    available: false,
   },
   {
     slug: "complete-guide-workflow-automation",
@@ -1943,8 +1947,18 @@ const blogPosts = ref([
     category: "Automation",
     icon: "🤖",
     gradient: "bg-gradient-to-br from-orange-500 to-red-600",
+    available: false,
   },
-]);
+];
+
+const blogPosts = computed(() => {
+  const published = publishedBlogs.value || [];
+  const taken = new Set(published.map((post) => post.slug));
+  return [
+    ...published,
+    ...comingSoonPosts.filter((post) => !taken.has(post.slug)),
+  ];
+});
 
 const BLOG_PREVIEW_LIMIT = 10;
 const showAllBlogPosts = ref(false);
@@ -1977,7 +1991,7 @@ const handleSubmit = async () => {
     if (response.status === 200) {
       submitStatus.value = {
         success: true,
-        message: "Thank you for your message! We will get back to you soon.",
+        message: "Thank you. I will get back to you soon.",
       };
       form.value = {
         name: "",
