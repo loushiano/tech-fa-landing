@@ -94,7 +94,7 @@ export default defineNuxtConfig({
         { name: "msapplication-TileColor", content: "#1E40AF" },
       ],
       link: [
-        { rel: "icon", type: "image/png", href: "/tech-fa-icon.png" },
+        { rel: "icon", type: "image/png", href: "/new-logo-mark.png" },
         { rel: "canonical", href: "https://tech-fa.ca/" },
       ],
     },

@@ -7,7 +7,8 @@
       <div class="container flex h-12 items-center justify-between px-4">
         <div class="flex items-center gap-6">
           <a aria-label="Homepage" class="flex items-center gap-2" href="/">
-            <img src="/tech-fa-full.png" class="h-8 w-auto" alt="Tech FA logo" width="723" height="250" />
+            <img src="/new-logo-mark.png" class="h-8 w-8 rounded-md" alt="" width="256" height="256" />
+            <span class="text-lg font-bold tracking-tight text-foreground">Tech FA</span>
           </a>
           <nav class="hidden md:flex items-center gap-6">
             <a
@@ -1779,7 +1780,8 @@
           <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div class="md:col-span-2">
               <div class="flex items-center gap-3 mb-4">
-                <img src="/tech-fa-full.png" class="h-14 w-auto" alt="Tech FA logo" width="723" height="250" />
+                <img src="/new-logo-mark.png" class="h-12 w-12 rounded-lg" alt="" width="256" height="256" />
+                <span class="text-2xl font-bold tracking-tight text-foreground">Tech FA</span>
               </div>
               <p
                 class="text-sm text-muted-foreground leading-relaxed max-w-md"
@@ -1798,6 +1800,13 @@
                     href="#about"
                     class="text-muted-foreground hover:text-primary transition"
                     >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#software-factory"
+                    class="text-muted-foreground hover:text-primary transition"
+                    >Software Factory</a
                   >
                 </li>
                 <li>

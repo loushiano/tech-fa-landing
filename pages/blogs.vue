@@ -7,9 +7,20 @@
       <div class="container flex h-16 items-center justify-between px-4">
         <div class="flex items-center gap-6">
           <NuxtLink aria-label="Homepage" class="flex items-center gap-2" to="/">
-            <img src="/tech-fa-full.png" class="h-14" alt="Tech FA" />
+            <img src="/new-logo-mark.png" class="h-9 w-9 rounded-md" alt="" width="256" height="256" />
+            <span class="text-lg font-bold tracking-tight text-foreground">Tech FA</span>
           </NuxtLink>
           <nav class="hidden md:flex items-center gap-6">
+            <NuxtLink
+              class="text-sm font-medium text-foreground hover:text-primary transition"
+              to="/#about"
+              >About</NuxtLink
+            >
+            <NuxtLink
+              class="text-sm font-medium text-foreground hover:text-primary transition"
+              to="/#software-factory"
+              >Software Factory</NuxtLink
+            >
             <NuxtLink
               class="text-sm font-medium text-foreground hover:text-primary transition"
               to="/#solutions"
@@ -23,7 +34,7 @@
             <NuxtLink
               class="text-sm font-medium text-foreground hover:text-primary transition"
               to="/#why-us"
-              >Why Us</NuxtLink
+              >Why me</NuxtLink
             >
             <NuxtLink
               class="text-sm font-semibold text-primary"
@@ -89,6 +100,18 @@
         <nav class="flex flex-col p-4 gap-4">
           <NuxtLink
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
+            to="/#about"
+            @click="mobileMenuOpen = false"
+            >About</NuxtLink
+          >
+          <NuxtLink
+            class="text-sm font-medium text-foreground hover:text-primary transition py-2"
+            to="/#software-factory"
+            @click="mobileMenuOpen = false"
+            >Software Factory</NuxtLink
+          >
+          <NuxtLink
+            class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             to="/#solutions"
             @click="mobileMenuOpen = false"
             >Solutions</NuxtLink
@@ -103,7 +126,7 @@
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             to="/#why-us"
             @click="mobileMenuOpen = false"
-            >Why Us</NuxtLink
+            >Why me</NuxtLink
           >
             <NuxtLink
             class="text-sm font-semibold text-primary py-2"
@@ -323,7 +346,8 @@
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div class="md:col-span-2">
             <div class="flex items-center gap-3 mb-4">
-              <img src="/tech-fa-full.png" class="h-14" alt="Tech FA" />
+              <img src="/new-logo-mark.png" class="h-12 w-12 rounded-lg" alt="" width="256" height="256" />
+              <span class="text-2xl font-bold tracking-tight text-foreground">Tech FA</span>
             </div>
             <p
               class="text-sm text-muted-foreground leading-relaxed max-w-md"
@@ -336,6 +360,20 @@
           <div>
             <h4 class="text-foreground font-semibold mb-4">Quick Links</h4>
             <ul class="space-y-2">
+              <li>
+                <NuxtLink
+                  to="/#about"
+                  class="text-muted-foreground hover:text-primary transition"
+                  >About</NuxtLink
+                >
+              </li>
+              <li>
+                <NuxtLink
+                  to="/#software-factory"
+                  class="text-muted-foreground hover:text-primary transition"
+                  >Software Factory</NuxtLink
+                >
+              </li>
               <li>
                 <NuxtLink
                   to="/#solutions"
@@ -354,7 +392,7 @@
                 <NuxtLink
                   to="/#why-us"
                   class="text-muted-foreground hover:text-primary transition"
-                  >Why Us</NuxtLink
+                  >Why me</NuxtLink
                 >
               </li>
               <li>
@@ -432,7 +470,7 @@ useSeoMeta({
     "Stay ahead with the latest trends, insights, and practical advice on AI-powered business automation, workflow optimization, and digital transformation.",
   ogDescription:
     "AI trends, automation strategies, and practical advice for modern businesses from Tech FA.",
-  ogImage: "/tech-fa-full.png",
+  ogImage: "/new-logo-white.png",
   ogUrl: "https://tech-fa.ca/blogs",
   ogType: "website",
   ogSiteName: "Tech FA",

@@ -44,7 +44,7 @@ function page(options: {
   <meta name="description" content="${esc(options.description)}">
   <meta name="robots" content="${esc(options.robots)}">
   <link rel="canonical" href="${esc(options.canonical)}">
-  <link rel="icon" type="image/png" href="/tech-fa-icon.png">
+  <link rel="icon" type="image/png" href="/new-logo-mark.png">
   <meta property="og:title" content="${esc(options.title)}">
   <meta property="og:description" content="${esc(options.description)}">
   <meta property="og:image" content="${esc(options.image)}">
@@ -64,11 +64,13 @@ function page(options: {
     <input id="nav-toggle" class="nav-toggle" type="checkbox">
     <div class="bar">
       <div class="brand-row">
-        <a class="brand" href="/" aria-label="Homepage"><img src="/tech-fa-full.png" alt="Tech FA"></a>
+        <a class="brand" href="/" aria-label="Homepage"><img src="/new-logo-mark.png" alt="" width="256" height="256"><span class="brand-name">Tech FA</span></a>
         <nav class="desktop-nav" aria-label="Primary">
+          <a href="/#about">About</a>
+          <a href="/#software-factory">Software Factory</a>
           <a href="/#solutions">Solutions</a>
           <a href="/#how-it-works">How It Works</a>
-          <a href="/#why-us">Why Us</a>
+          <a href="/#why-us">Why me</a>
           <a href="/blogs">Blog</a>
           <a href="/#contact">Contact</a>
         </nav>
@@ -77,9 +79,11 @@ function page(options: {
       <label class="nav-button" for="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
     </div>
     <nav class="mobile-nav" aria-label="Mobile">
+      <a href="/#about">About</a>
+      <a href="/#software-factory">Software Factory</a>
       <a href="/#solutions">Solutions</a>
       <a href="/#how-it-works">How It Works</a>
-      <a href="/#why-us">Why Us</a>
+      <a href="/#why-us">Why me</a>
       <a href="/blogs">Blog</a>
       <a href="/#contact">Contact</a>
       <a class="pill" href="/#contact">Work with me</a>
@@ -89,14 +93,17 @@ function page(options: {
   <footer class="site-footer">
     <div class="footer-grid">
       <div>
-        <img src="/tech-fa-full.png" alt="Tech FA">
+        <div class="footer-brand"><img src="/new-logo-mark.png" alt="" width="256" height="256"><span class="brand-name">Tech FA</span></div>
         <p>Ali Fawaz builds software with the newest AI technologies. Pricing is custom, based on your budget.</p>
       </div>
       <div>
         <h2>Quick Links</h2>
         <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#software-factory">Software Factory</a></li>
           <li><a href="/#solutions">Solutions</a></li>
           <li><a href="/#how-it-works">How It Works</a></li>
+          <li><a href="/#why-us">Why me</a></li>
           <li><a href="/blogs">Blog</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
@@ -121,7 +128,7 @@ function page(options: {
 
 export function renderBlogDocument(post: GeneratedBlogPost): string {
   const canonical = `${SITE}/blog/${post.slug}`;
-  const image = post.image ? `${SITE}${post.image}` : `${SITE}/tech-fa-full.png`;
+  const image = post.image ? `${SITE}${post.image}` : `${SITE}/new-logo-white.png`;
   const title = `${post.title} | Tech FA Blog`;
   const shareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}`;
   const hero = post.image
@@ -140,7 +147,7 @@ export function renderBlogDocument(post: GeneratedBlogPost): string {
       name: "Tech FA",
       legalName: "Afawaz Technologies Inc.",
       url: SITE,
-      logo: { "@type": "ImageObject", url: `${SITE}/tech-fa-full.png` },
+      logo: { "@type": "ImageObject", url: `${SITE}/new-logo-white.png` },
     },
   });
 
@@ -194,7 +201,7 @@ export function renderBlogNotFound(slug: string): string {
     description: "The blog post you are looking for was not found.",
     canonical,
     robots: "noindex",
-    image: `${SITE}/tech-fa-full.png`,
+    image: `${SITE}/new-logo-white.png`,
     main: `<main class="missing">
     <h1>Blog Post Not Found</h1>
     <p>The blog post you're looking for doesn't exist or has been moved.</p>
