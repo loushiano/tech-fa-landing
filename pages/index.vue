@@ -12,6 +12,11 @@
           <nav class="hidden md:flex items-center gap-6">
             <a
               class="text-sm font-medium text-foreground hover:text-primary transition"
+              href="#about"
+              >About</a
+            >
+            <a
+              class="text-sm font-medium text-foreground hover:text-primary transition"
               href="#software-factory"
               >Software Factory</a
             >
@@ -94,6 +99,12 @@
         <nav class="flex flex-col p-4 gap-4">
           <a
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
+            href="#about"
+            @click="mobileMenuOpen = false"
+            >About</a
+          >
+          <a
+            class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             href="#software-factory"
             @click="mobileMenuOpen = false"
             >Software Factory</a
@@ -148,57 +159,102 @@
           class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-secondary/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3"
         ></div>
         <div
-          class="flex flex-col items-center pt-24 sm:pt-28 md:pt-32 lg:pt-40 pb-16 sm:pb-20 md:pb-24 relative z-10"
+          class="flex flex-col items-center pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-16 sm:pb-20 md:pb-24 relative z-10"
         >
           <div
             class="grid w-full max-w-6xl items-center gap-10 px-4 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14"
           >
-            <div class="hero-title flex justify-center">
-              <span
-                class="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-2"
-                >Your Own AI-Powered Software Factory</span
-              >
-            </div>
-            <h1
-              class="hero-title text-center text-foreground font-semibold tracking-[-0.02em] text-[2.25rem] sm:text-[3rem] md:text-[3.5rem] lg:text-[4rem] leading-tight"
-            >
-              <span class="inline">We Don't Just Give You a </span>
-              <span class="inline text-primary">Fish. </span>
-              <span class="inline">We Let AI </span>
-              <span class="inline text-secondary">Fish for You.</span>
-            </h1>
-            <p
-              class="hero-subtitle text-center text-lg sm:text-xl text-muted-foreground mt-6 max-w-3xl mx-auto"
-            >
-              Other companies sell you one piece of software, then charge
-              consulting fees every time you need a change. We set up a
-              software factory for your business: we build every tool you
-              need, and from then on, adding or fixing anything costs
-              pennies per task.
-            </p>
-          </div>
-          <div
-            class="hero-buttons mx-auto mt-8 flex w-full max-w-2xl flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0"
-          >
-            <div class="flex flex-col items-center gap-4">
-              <div
-                class="flex flex-col sm:flex-row gap-3 justify-center w-full sm:w-auto"
-              >
-                <a
-                  class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold shadow h-12 rounded-full px-8 bg-primary hover:bg-primary-focus text-primary-content transition-all duration-300"
-                  href="#contact"
-                  >Get Started Free</a
-                >
-                <a
-                  class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 border-2 border-primary text-primary hover:bg-primary/5 transition-all duration-300"
-                  href="#how-it-works"
-                  >See How It Works</a
+            <div class="flex flex-col space-y-6">
+              <div>
+                <span
+                  class="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-semibold"
+                  >Ali Fawaz, software engineer</span
                 >
               </div>
-              <p class="text-sm text-muted-foreground">
-                Every tool you need &middot; Pay for tasks, not consulting hours
+              <h1
+                class="text-foreground font-semibold tracking-[-0.02em] text-[2.25rem] sm:text-[3rem] md:text-[3.25rem] lg:text-[3.75rem] leading-tight"
+              >
+                I Don't Just Give You a <span class="text-primary">Fish.</span>
+                I Let AI <span class="text-secondary">Fish for You.</span>
+              </h1>
+              <p class="text-lg sm:text-xl text-muted-foreground max-w-2xl">
+                I'm Ali. Most software companies sell you one tool, then charge
+                consulting fees every time you need a change. I set up a
+                software factory for your business instead: I build every tool
+                you need, and from then on, adding or fixing anything costs
+                pennies per task.
               </p>
+              <div class="flex flex-col gap-4">
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <a
+                    class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 bg-primary hover:bg-primary-focus text-primary-content transition-colors"
+                    href="#contact"
+                    >Work with me</a
+                  >
+                  <a
+                    class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 border border-primary text-primary hover:bg-primary/5 transition-colors"
+                    href="#about"
+                    >Read about Ali</a
+                  >
+                </div>
+                <p class="text-sm text-muted-foreground">
+                  One person, not a consulting firm. You pay for tasks, not
+                  consulting hours.
+                </p>
+              </div>
             </div>
+            <figure class="mx-auto w-full max-w-md lg:max-w-none">
+              <img
+                src="/ali-fawaz.jpg"
+                alt="Portrait of Ali Fawaz, software engineer"
+                width="800"
+                height="800"
+                fetchpriority="high"
+                decoding="async"
+                class="aspect-square w-full rounded-3xl object-cover object-center border border-base-300"
+              />
+              <figcaption
+                class="mt-3 text-sm text-muted-foreground text-center lg:text-left"
+              >
+                Ali Fawaz. 10 years building software, 3 years putting AI into
+                real businesses.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-20 bg-background border-t border-base-300">
+        <div class="container mx-auto px-4">
+          <div class="max-w-3xl mx-auto">
+            <span
+              class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
+              >About Ali Fawaz</span
+            >
+            <h2
+              class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-6"
+            >
+              Who is Ali Fawaz?
+            </h2>
+            <p class="text-lg text-foreground leading-relaxed mb-6">
+              Ali Fawaz is a software engineer with 10 years of building
+              software and 3 years of integrating AI systems. He is one person,
+              not a consulting firm, and with AI he can do the work a whole team
+              used to do. He designs, builds, and deploys every system himself.
+            </p>
+            <p class="text-lg text-muted-foreground leading-relaxed mb-6">
+              I'm passionate about bringing software into real businesses. I
+              look at where your time and money go, then build the tools that
+              fix it: dashboards, bookings, AI automations, websites, internal
+              tools. You talk to the person who builds them, not an account
+              manager.
+            </p>
+            <p class="text-lg text-muted-foreground leading-relaxed">
+              I won't leave you hanging. Once your tools are built, changes
+              cost pennies per task. And if you'd rather run things yourself,
+              I'll teach you how to monitor and maintain what I built.
+            </p>
           </div>
         </div>
       </section>
@@ -220,7 +276,7 @@
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Software is never finished. Your business changes, and your
                 tools need to change with it. That's where most companies make
-                their money, and where we save you yours.
+                their money, and where I save you yours.
               </p>
             </div>
 
@@ -234,7 +290,7 @@
                   Giving you a fish
                 </p>
                 <h3 class="text-2xl font-semibold text-foreground mb-4">
-                  A typical software company
+                  A typical consulting firm
                 </h3>
                 <ul class="space-y-3 text-muted-foreground">
                   <li class="flex gap-3">
@@ -265,7 +321,7 @@
                   Teaching you to fish
                 </p>
                 <h3 class="text-2xl font-semibold mb-4">
-                  Your Tech FA software factory
+                  Your software factory, built by Ali
                 </h3>
                 <ul class="space-y-3 text-primary-100">
                   <li class="flex gap-3">
@@ -328,7 +384,7 @@
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                Tools Our Factory Has Built
+                Tools I've Already Built
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
                 These AI assistants already run for real businesses. Use one as
@@ -905,7 +961,7 @@
               </h3>
               <p class="text-muted-foreground max-w-lg mx-auto">
                 That's what the factory is for. Dashboards, bookings, invoice
-                processing, internal tools: if your business needs it, we can
+                processing, internal tools: if your business needs it, I can
                 build it.
                 <a
                   href="#contact"
@@ -933,19 +989,19 @@
                 How it works
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                We build the tools your business needs, then keep them improving
+                I build the tools your business needs, then keep them improving
                 for pennies per task.
               </p>
             </div>
 
             <div class="max-w-3xl mx-auto space-y-0">
-              <!-- Step 1: Tell us what you need -->
+              <!-- Step 1: Tell me what you need -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
+                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
                   >
                     1
                   </div>
@@ -971,10 +1027,10 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    Tell Us What You Need
+                    Tell Me What You Need
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    Send us a message or book a call. Tell us how your business
+                    Send me a message or book a call. Tell me how your business
                     runs, the tools you use, and the tools you wish you had.
                   </p>
                 </div>
@@ -986,7 +1042,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
+                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
                   >
                     2
                   </div>
@@ -1012,23 +1068,23 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    We Find Where to Save and Grow
+                    I Find Where You Can Save and Grow
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    We look at where time and money go, and agree with you what
+                    I look at where your time and money go, and we agree on what
                     to build first: the tools that will cut the most cost or
                     bring in the most business.
                   </p>
                 </div>
               </div>
 
-              <!-- Step 3: We build your tools -->
+              <!-- Step 3: I build your tools -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
+                    class="w-14 h-14 rounded-full bg-primary text-primary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
                   >
                     3
                   </div>
@@ -1054,11 +1110,11 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    We Build Your Tools
+                    I Build Your Tools
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
                     Dashboards, bookings, AI automations, websites, internal
-                    tools: we build what fits the way you work, not a generic
+                    tools: I build what fits the way you work, not a generic
                     product you have to work around.
                   </p>
                 </div>
@@ -1070,7 +1126,7 @@
               >
                 <div class="flex flex-col items-center">
                   <div
-                    class="relative z-10 mx-auto mb-5 flex h-8 w-8 items-center justify-center rounded-full border border-base-300 bg-background text-sm text-foreground"
+                    class="w-14 h-14 rounded-full bg-secondary text-secondary-content text-xl font-bold flex items-center justify-center flex-shrink-0 z-10"
                   >
                     4
                   </div>
@@ -1098,12 +1154,11 @@
                     Keep Improving for Pennies
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    Need a new report, a fix, or another automation? Just ask.
+                    Need a new report, a fix, or another automation? Just ask me.
                     Each task costs pennies, not consulting hours, so your tools
                     keep growing with your business.
                   </p>
-                </li>
-              </ol>
+                </div>
               </div>
             </div>
 
@@ -1112,14 +1167,14 @@
                 href="#contact"
                 class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-content font-semibold hover:bg-primary-focus transition-colors"
               >
-                Tell Us What You Need
+                Tell Me What You Need
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Why Us -->
+      <!-- Why work with Ali -->
       <section id="why-us" class="py-20 bg-base-100">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
@@ -1131,13 +1186,13 @@
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                Why companies bring me in
+                Why Businesses Work With Me
               </h2>
               <p
                 class="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
               >
-                Other companies hand you a fish. We give you a software factory
-                that keeps building for you.
+                Consulting firms hand you a fish and bill you for every change.
+                I give you a software factory that keeps building for you.
               </p>
             </div>
 
@@ -1169,7 +1224,7 @@
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   Analysis, optimization, bookings, AI automations, websites and
-                  internal tools, all from one partner instead of a stack of
+                  internal tools, all from one person instead of a stack of
                   subscriptions that don't talk to each other.
                 </p>
               </div>
@@ -1201,7 +1256,7 @@
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   Most companies make their money on every change after launch.
-                  With us, adding or fixing something costs pennies per task,
+                  With me, adding or fixing something costs pennies per task,
                   not consulting hours and minimum fees.
                 </p>
               </div>
@@ -1229,10 +1284,10 @@
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  One person, a whole team's work
+                  Newest AI Technologies
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  AI does the heavy lifting in how we build and maintain your
+                  AI does the heavy lifting in how I build and maintain your
                   tools. That's why changes are fast and cheap, and why your
                   tools keep up as the technology moves.
                 </p>
@@ -1261,7 +1316,7 @@
                   </svg>
                 </div>
                 <h3 class="text-2xl font-semibold text-foreground mb-3">
-                  Higher performance, then automation
+                  Tailored to Your Business
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   No generic software you have to work around. Every tool is
@@ -1397,11 +1452,12 @@
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-              <NuxtLink
-                v-for="(post, i) in visibleBlogPosts"
+              <component
+                :is="post.available === false ? 'div' : 'a'"
+                v-for="post in visibleBlogPosts"
                 :key="post.slug"
-                :to="`/blog/${post.slug}`"
-                class="group bg-background rounded-2xl border border-base-300 overflow-hidden hover:shadow-lg transition-all duration-300"
+                :href="post.available === false ? undefined : `/blog/${post.slug}`"
+                class="group bg-background rounded-2xl border border-base-300 overflow-hidden transition-all duration-300"
               >
                 <div
                   class="h-48 relative overflow-hidden"
