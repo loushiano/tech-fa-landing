@@ -34,7 +34,7 @@
             <a
               class="text-sm font-medium text-foreground hover:text-primary transition"
               href="#why-us"
-              >Why me</a
+              >Why Us</a
             >
             <NuxtLink
               class="text-sm font-medium text-foreground hover:text-primary transition"
@@ -52,7 +52,7 @@
           <a
             class="inline-flex items-center justify-center whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
             href="#contact"
-            >Work with me</a
+            >Work with us</a
           >
         </div>
         <button
@@ -126,7 +126,7 @@
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             href="#why-us"
             @click="mobileMenuOpen = false"
-            >Why me</a
+            >Why Us</a
           >
           <NuxtLink
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
@@ -144,7 +144,7 @@
             class="inline-flex items-center justify-center bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
             href="#contact"
             @click="mobileMenuOpen = false"
-            >Work with me</a
+            >Work with us</a
           >
         </nav>
       </div>
@@ -162,65 +162,44 @@
         <div
           class="flex flex-col items-center pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-16 sm:pb-20 md:pb-24 relative z-10"
         >
-          <div
-            class="grid w-full max-w-6xl items-center gap-10 px-4 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14"
-          >
-            <div class="flex flex-col space-y-6">
-              <div>
-                <span
-                  class="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-semibold"
-                  >Ali Fawaz, software engineer</span
-                >
-              </div>
-              <h1
-                class="text-foreground font-semibold tracking-[-0.02em] text-[2.25rem] sm:text-[3rem] md:text-[3.25rem] lg:text-[3.75rem] leading-tight"
+          <div class="flex w-full max-w-5xl flex-col space-y-6 pt-8 px-4">
+            <div class="flex justify-center">
+              <span
+                class="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-semibold"
+                >Your Own AI-Powered Software Factory</span
               >
-                I Don't Just Give You a <span class="text-primary">Fish.</span>
-                I Let AI <span class="text-secondary">Fish for You.</span>
-              </h1>
-              <p class="text-lg sm:text-xl text-muted-foreground max-w-2xl">
-                I'm Ali. Most software companies sell you one tool, then charge
-                consulting fees every time you need a change. I set up a
-                software factory for your business instead: I build every tool
-                you need, and from then on, adding or fixing anything costs
-                pennies per task.
-              </p>
-              <div class="flex flex-col gap-4">
-                <div class="flex flex-col sm:flex-row gap-3">
-                  <a
-                    class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 bg-primary hover:bg-primary-focus text-primary-content transition-colors"
-                    href="#contact"
-                    >Work with me</a
-                  >
-                  <a
-                    class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 border border-primary text-primary hover:bg-primary/5 transition-colors"
-                    href="#about"
-                    >Read about Ali</a
-                  >
-                </div>
-                <p class="text-sm text-muted-foreground">
-                  One person, not a consulting firm. You pay for tasks, not
-                  consulting hours.
-                </p>
-              </div>
             </div>
-            <figure class="mx-auto w-full max-w-md lg:max-w-none">
-              <img
-                src="/ali-fawaz.jpg"
-                alt="Portrait of Ali Fawaz, software engineer"
-                width="800"
-                height="800"
-                fetchpriority="high"
-                decoding="async"
-                class="aspect-square w-full rounded-3xl object-cover object-center border border-base-300"
-              />
-              <figcaption
-                class="mt-3 text-sm text-muted-foreground text-center lg:text-left"
+            <h1
+              class="text-center text-foreground font-semibold tracking-[-0.02em] text-[2.25rem] sm:text-[3rem] md:text-[3.5rem] lg:text-[4rem] leading-tight"
+            >
+              <span class="sm:block">We Don't Just Give You a <span class="text-primary">Fish.</span></span>
+              <span class="sm:block">We Let AI <span class="text-secondary">Fish for You.</span></span>
+            </h1>
+            <p
+              class="text-center text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto"
+            >
+              Most software companies sell you one tool, then charge consulting
+              fees every time you need a change. We set up a software factory
+              for your business instead: we build every tool you need, and from
+              then on, adding or fixing anything costs pennies per task.
+            </p>
+          </div>
+          <div class="mt-8 flex flex-col items-center gap-4 px-4">
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+              <a
+                class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 bg-primary hover:bg-primary-focus text-primary-content transition-colors"
+                href="#contact"
+                >Work with us</a
               >
-                Ali Fawaz. 10 years building software, 3 years putting AI into
-                real businesses.
-              </figcaption>
-            </figure>
+              <a
+                class="inline-flex items-center justify-center whitespace-nowrap text-sm font-semibold h-12 rounded-full px-8 border border-primary text-primary hover:bg-primary/5 transition-colors"
+                href="#how-it-works"
+                >See how it works</a
+              >
+            </div>
+            <p class="text-sm text-muted-foreground">
+              Every tool you need. Pay for tasks, not consulting hours.
+            </p>
           </div>
         </div>
       </section>
@@ -231,30 +210,29 @@
           <div class="max-w-3xl mx-auto">
             <span
               class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-              >About Ali Fawaz</span
+              >About Tech FA</span
             >
             <h2
               class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-6"
             >
-              Who is Ali Fawaz?
+              Software built around your business
             </h2>
             <p class="text-lg text-foreground leading-relaxed mb-6">
-              Ali Fawaz is a software engineer with 10 years of building
-              software and 3 years of integrating AI systems. He is one person,
-              not a consulting firm, and with AI he can do the work a whole team
-              used to do. He designs, builds, and deploys every system himself.
+              Tech FA builds the software businesses run on: dashboards,
+              bookings, AI automations, websites and internal tools. We use the
+              newest AI technologies to design, build and maintain them, which
+              is how we do the work of a much larger team at a fraction of the
+              cost.
             </p>
             <p class="text-lg text-muted-foreground leading-relaxed mb-6">
-              I'm passionate about bringing software into real businesses. I
-              look at where your time and money go, then build the tools that
-              fix it: dashboards, bookings, AI automations, websites, internal
-              tools. You talk to the person who builds them, not an account
-              manager.
+              You work directly with the people building your tools, not an
+              account manager. We look at where your time and money go, then
+              build what fixes it.
             </p>
             <p class="text-lg text-muted-foreground leading-relaxed">
-              I won't leave you hanging. Once your tools are built, changes
+              We won't leave you hanging. Once your tools are built, changes
               cost pennies per task. And if you'd rather run things yourself,
-              I'll teach you how to monitor and maintain what I built.
+              we'll teach your team how to monitor and maintain what we built.
             </p>
           </div>
         </div>
@@ -277,7 +255,7 @@
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Software is never finished. Your business changes, and your
                 tools need to change with it. That's where most companies make
-                their money, and where I save you yours.
+                their money, and where we save you yours.
               </p>
             </div>
 
@@ -322,7 +300,7 @@
                   Teaching you to fish
                 </p>
                 <h3 class="text-2xl font-semibold mb-4">
-                  Your software factory, built by Ali
+                  Your Tech FA software factory
                 </h3>
                 <ul class="space-y-3 text-primary-100">
                   <li class="flex gap-3">
@@ -385,7 +363,7 @@
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                Tools I've Already Built
+                Tools We've Already Built
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
                 These AI assistants already run for real businesses. Use one as
@@ -962,12 +940,12 @@
               </h3>
               <p class="text-muted-foreground max-w-lg mx-auto">
                 That's what the factory is for. Dashboards, bookings, invoice
-                processing, internal tools: if your business needs it, I can
+                processing, internal tools: if your business needs it, we can
                 build it.
                 <a
                   href="#contact"
                   class="text-primary font-semibold hover:underline"
-                  >Tell me what you need.</a
+                  >Tell us what you need.</a
                 >
               </p>
             </div>
@@ -990,13 +968,13 @@
                 How it works
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                I build the tools your business needs, then keep them improving
+                We build the tools your business needs, then keep them improving
                 for pennies per task.
               </p>
             </div>
 
             <div class="max-w-3xl mx-auto space-y-0">
-              <!-- Step 1: Tell me what you need -->
+              <!-- Step 1: Tell us what you need -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
               >
@@ -1028,10 +1006,10 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    Tell Me What You Need
+                    Tell Us What You Need
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    Send me a message or book a call. Tell me how your business
+                    Send us a message or book a call. Tell us how your business
                     runs, the tools you use, and the tools you wish you had.
                   </p>
                 </div>
@@ -1069,17 +1047,17 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    I Find Where You Can Save and Grow
+                    We Find Where You Can Save and Grow
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    I look at where your time and money go, and we agree on what
+                    We look at where your time and money go, and agree with you on what
                     to build first: the tools that will cut the most cost or
                     bring in the most business.
                   </p>
                 </div>
               </div>
 
-              <!-- Step 3: I build your tools -->
+              <!-- Step 3: We build your tools -->
               <div
                 class="relative flex gap-6 md:gap-8 pb-12"
               >
@@ -1111,11 +1089,11 @@
                     </svg>
                   </div>
                   <h3 class="text-xl font-semibold text-foreground mb-2">
-                    I Build Your Tools
+                    We Build Your Tools
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
                     Dashboards, bookings, AI automations, websites, internal
-                    tools: I build what fits the way you work, not a generic
+                    tools: we build what fits the way you work, not a generic
                     product you have to work around.
                   </p>
                 </div>
@@ -1155,7 +1133,7 @@
                     Keep Improving for Pennies
                   </h3>
                   <p class="text-muted-foreground leading-relaxed">
-                    Need a new report, a fix, or another automation? Just ask me.
+                    Need a new report, a fix, or another automation? Just ask.
                     Each task costs pennies, not consulting hours, so your tools
                     keep growing with your business.
                   </p>
@@ -1168,32 +1146,32 @@
                 href="#contact"
                 class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-content font-semibold hover:bg-primary-focus transition-colors"
               >
-                Tell Me What You Need
+                Tell Us What You Need
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Why work with Ali -->
+      <!-- Why Us -->
       <section id="why-us" class="py-20 bg-base-100">
         <div class="container mx-auto px-4">
           <div class="max-w-5xl mx-auto">
             <div class="text-center">
               <span
                 class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-                >Why work with me</span
+                >Why Tech FA</span
               >
               <h2
                 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4"
               >
-                Why Businesses Work With Me
+                Why Businesses Choose Us
               </h2>
               <p
                 class="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
               >
                 Consulting firms hand you a fish and bill you for every change.
-                I give you a software factory that keeps building for you.
+                We give you a software factory that keeps building for you.
               </p>
             </div>
 
@@ -1225,7 +1203,7 @@
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   Analysis, optimization, bookings, AI automations, websites and
-                  internal tools, all from one person instead of a stack of
+                  internal tools, all from one partner instead of a stack of
                   subscriptions that don't talk to each other.
                 </p>
               </div>
@@ -1257,7 +1235,7 @@
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
                   Most companies make their money on every change after launch.
-                  With me, adding or fixing something costs pennies per task,
+                  With us, adding or fixing something costs pennies per task,
                   not consulting hours and minimum fees.
                 </p>
               </div>
@@ -1288,7 +1266,7 @@
                   Newest AI Technologies
                 </h3>
                 <p class="text-muted-foreground leading-relaxed">
-                  AI does the heavy lifting in how I build and maintain your
+                  AI does the heavy lifting in how we build and maintain your
                   tools. That's why changes are fast and cheap, and why your
                   tools keep up as the technology moves.
                 </p>
@@ -1345,7 +1323,7 @@
                 What changes when the systems are live
               </h2>
               <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Two businesses I have worked with, in their own words.
+                Two businesses we have worked with, in their own words.
               </p>
             </div>
 
@@ -1369,7 +1347,7 @@
                 <blockquote
                   class="text-foreground text-lg leading-relaxed mb-6"
                 >
-                  "Ali Fawaz connected our scheduling, billing, and payroll
+                  "Tech FA connected our scheduling, billing, and payroll
                   systems in weeks. What used to take our team hours of manual
                   data entry now happens automatically. We've saved over 20
                   hours per week and virtually eliminated billing errors."
@@ -1408,7 +1386,7 @@
                 <blockquote
                   class="text-foreground text-lg leading-relaxed mb-6"
                 >
-                  "The AI automation Ali Fawaz built for us transformed how we
+                  "The AI automation Tech FA built for us transformed how we
                   process documents. What used to require three people reviewing
                   reports now happens instantly with higher accuracy. It's been a
                   game-changer for our operations."
@@ -1552,14 +1530,14 @@
           <div class="text-center mb-12">
             <span
               class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4"
-                >Talk to Ali</span
+                >Talk to Us</span
             >
             <h2 class="text-4xl font-bold text-foreground mb-4">
-              Tell me where performance is stuck
+              Tell Us What You Need
             </h2>
             <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Describe the work and your budget. I will tell you where software and the newest AI technologies
-              can raise performance.
+              Describe the work you want off your team's plate. We'll show you
+              which tools to build first and what they're worth to your business.
             </p>
           </div>
           <div
@@ -1578,7 +1556,7 @@
                     <i class="fa-solid fa-envelope text-white text-xl"></i>
                   </div>
                   <div>
-                    <h4 class="font-semibold text-foreground">Email me</h4>
+                    <h4 class="font-semibold text-foreground">Email us</h4>
                     <p class="text-primary">ali@tech-fa.ca</p>
                   </div>
                 </div>
@@ -1596,7 +1574,7 @@
                       Schedule a Call
                     </h4>
                     <p class="text-muted-foreground">
-                      Tell me your budget
+                      Tell us what you need
                     </p>
                   </div>
                 </div>
@@ -1619,7 +1597,7 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >Custom pricing, based on your budget</span
+                      >Every tool your business needs</span
                     >
                   </div>
                   <div class="flex items-center gap-3 mb-2">
@@ -1637,7 +1615,7 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >I will not leave you hanging</span
+                      >Changes cost pennies per task</span
                     >
                   </div>
                   <div class="flex items-center gap-3">
@@ -1655,14 +1633,14 @@
                       />
                     </svg>
                     <span class="text-foreground font-medium"
-                      >I teach you to monitor and maintain it</span
+                      >We teach your team to maintain it</span
                     >
                   </div>
                 </div>
               </div>
               <div class="mt-8">
                 <p class="mb-4 text-muted-foreground font-medium">
-                  Find me on LinkedIn
+                  Find us on LinkedIn
                 </p>
                 <div class="flex space-x-3">
                   <a
@@ -1670,7 +1648,7 @@
                     class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-primary-focus cursor-pointer transition-all duration-300"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Ali Fawaz on LinkedIn"
+                    aria-label="Tech FA on LinkedIn"
                   >
                     <i class="fa-brands fa-linkedin-in text-lg"></i>
                   </a>
@@ -1682,7 +1660,7 @@
                 class="bg-base-100 p-8 rounded-2xl border border-base-300"
               >
                 <h3 class="text-2xl font-semibold mb-6 text-foreground">
-                  Send me a message
+                  Send us a message
                 </h3>
                 <form @submit.prevent="handleSubmit" class="space-y-4">
                   <div class="mb-4">
@@ -1740,7 +1718,7 @@
                       rows="4"
                       v-model="form.message"
                       class="w-full p-4 bg-background border border-base-300 rounded-xl text-foreground placeholder:text-muted-foreground focus:ring-2 focus:ring-primary focus:border-primary transition-all duration-300"
-                      placeholder="Tell me about the work you want software or the newest AI technologies to take on"
+                      placeholder="Tell us about the work you want software or AI to take on"
                       required
                     ></textarea>
                   </div>
@@ -1786,9 +1764,9 @@
               <p
                 class="text-sm text-muted-foreground leading-relaxed max-w-md"
               >
-                Ali Fawaz is one person, not a company, who can do the work a
-                whole team used to do. 10 years building software, 3 years
-                integrating the newest AI technologies.
+                Tech FA builds the tools your business needs with the newest AI
+                technologies. Once they're built, changes cost pennies per task,
+                not consulting fees.
               </p>
             </div>
 
@@ -1827,7 +1805,7 @@
                   <a
                     href="#why-us"
                     class="text-muted-foreground hover:text-primary transition"
-                    >Why me</a
+                    >Why Us</a
                   >
                 </li>
                 <li>
@@ -1876,7 +1854,7 @@
                   class="w-10 h-10 bg-base-200 hover:bg-primary rounded-lg flex items-center justify-center transition-all duration-300"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Ali Fawaz on LinkedIn"
+                  aria-label="Tech FA on LinkedIn"
                   ><i
                     class="fab fa-linkedin text-muted-foreground hover:text-primary-content"
                   ></i
@@ -1894,23 +1872,23 @@
 import { ref, computed, onMounted } from "vue";
 
 useSeoMeta({
-  title: "Ali Fawaz | Software Engineering Arm for Businesses",
-  ogTitle: "Ali Fawaz | Software Engineering Arm for Businesses",
+  title: "Tech FA | Your AI-Powered Software Factory",
+  ogTitle: "Tech FA | Your AI-Powered Software Factory",
   description:
-    "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
+    "Tech FA builds every tool your business needs, from dashboards and bookings to AI automations, then keeps improving them for pennies per task instead of consulting fees.",
   ogDescription:
-    "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
-  ogImage: "https://tech-fa.ca/ali-fawaz.jpg",
-  ogImageAlt: "Portrait of Ali Fawaz, software engineer",
+    "Tech FA builds every tool your business needs, from dashboards and bookings to AI automations, then keeps improving them for pennies per task instead of consulting fees.",
+  ogImage: "https://tech-fa.ca/new-logo-white.png",
+  ogImageAlt: "Tech FA logo",
   ogUrl: "https://tech-fa.ca",
-  ogType: "profile",
-  ogSiteName: "Ali Fawaz",
-  twitterCard: "summary_large_image",
-  twitterTitle: "Ali Fawaz | Software Engineering Arm for Businesses",
+  ogType: "website",
+  ogSiteName: "Tech FA",
+  twitterCard: "summary",
+  twitterTitle: "Tech FA | Your AI-Powered Software Factory",
   twitterDescription:
-    "One person, not a company, who can do the work a whole team used to do.",
+    "Every tool your business needs. Pay for tasks, not consulting hours.",
   robots: "index, follow",
-  author: "Ali Fawaz",
+  author: "Tech FA",
 });
 
 useHead({
@@ -1923,50 +1901,36 @@ useHead({
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "Person",
-            "@id": "https://tech-fa.ca/#ali-fawaz",
-            name: "Ali Fawaz",
-            givenName: "Ali",
-            familyName: "Fawaz",
-            url: "https://tech-fa.ca/",
-            image: "https://tech-fa.ca/ali-fawaz.jpg",
-            jobTitle: "Software Engineer",
-            email: "ali@tech-fa.ca",
-            description:
-              "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. He has 10 years of building software and 3 years of integrating AI systems, and he works as a software engineering arm for businesses.",
-            knowsAbout: [
-              "Software engineering",
-              "AI systems integration",
-              "Newest AI technologies",
-              "Business automation",
-              "Workflow automation",
-            ],
-            worksFor: { "@id": "https://tech-fa.ca/#organization" },
-          },
-          {
             "@type": "Organization",
             "@id": "https://tech-fa.ca/#organization",
             name: "Tech FA",
             legalName: "Afawaz Technologies Inc.",
             url: "https://tech-fa.ca/",
+            logo: "https://tech-fa.ca/new-logo-white.png",
             email: "ali@tech-fa.ca",
+            description:
+              "Tech FA builds every tool your business needs, from dashboards and bookings to AI automations, then keeps improving them for pennies per task instead of consulting fees.",
+            knowsAbout: [
+              "Software development",
+              "AI systems integration",
+              "Business automation",
+              "Workflow automation",
+            ],
           },
           {
-            "@type": "ProfilePage",
+            "@type": "WebPage",
             "@id": "https://tech-fa.ca/#webpage",
             url: "https://tech-fa.ca/",
-            name: "Ali Fawaz | Software Engineering Arm for Businesses",
-            dateModified: "2026-10-13",
+            name: "Tech FA | Your AI-Powered Software Factory",
             inLanguage: "en",
-            mainEntity: { "@id": "https://tech-fa.ca/#ali-fawaz" },
-            about: { "@id": "https://tech-fa.ca/#ali-fawaz" },
+            about: { "@id": "https://tech-fa.ca/#organization" },
           },
           {
             "@type": "WebSite",
             "@id": "https://tech-fa.ca/#website",
-            name: "Ali Fawaz",
+            name: "Tech FA",
             url: "https://tech-fa.ca/",
-            publisher: { "@id": "https://tech-fa.ca/#ali-fawaz" },
+            publisher: { "@id": "https://tech-fa.ca/#organization" },
             copyrightHolder: { "@id": "https://tech-fa.ca/#organization" },
           },
         ],
@@ -2056,7 +2020,7 @@ const handleSubmit = async () => {
     if (response.status === 200) {
       submitStatus.value = {
         success: true,
-        message: "Thank you. I will get back to you soon.",
+        message: "Thank you. We will get back to you soon.",
       };
       form.value = {
         name: "",

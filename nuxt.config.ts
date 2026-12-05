@@ -43,51 +43,51 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: "en" },
-      title: "Ali Fawaz | Software Engineering Arm for Businesses",
+      title: "Tech FA | Your AI-Powered Software Factory",
       meta: [
         { charset: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         {
           name: "description",
           content:
-            "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
+            "Tech FA builds every tool your business needs, from dashboards and bookings to AI automations, then keeps improving them for pennies per task instead of consulting fees.",
         },
         {
           name: "keywords",
           content:
-            "Ali Fawaz, software engineering arm, newest AI technologies, AI systems integration, business automation, software engineer",
+            "Tech FA, software factory, AI automation, custom business software, online bookings, business dashboards, AI integration",
         },
-        { name: "author", content: "Ali Fawaz" },
+        { name: "author", content: "Tech FA" },
         { name: "robots", content: "index, follow" },
 
         // Open Graph
         {
           property: "og:title",
-          content: "Ali Fawaz | Software Engineering Arm for Businesses",
+          content: "Tech FA | Your AI-Powered Software Factory",
         },
         {
           property: "og:description",
           content:
-            "Ali Fawaz is one person, not a company, who can do the work a whole team used to do. 10 years building software, 3 years with the newest AI technologies.",
+            "Tech FA builds every tool your business needs, from dashboards and bookings to AI automations, then keeps improving them for pennies per task instead of consulting fees.",
         },
-        { property: "og:image", content: "https://tech-fa.ca/ali-fawaz.jpg" },
+        { property: "og:image", content: "https://tech-fa.ca/new-logo-white.png" },
         { property: "og:url", content: "https://tech-fa.ca/" },
-        { property: "og:type", content: "profile" },
-        { property: "og:site_name", content: "Ali Fawaz" },
+        { property: "og:type", content: "website" },
+        { property: "og:site_name", content: "Tech FA" },
         { property: "og:locale", content: "en_US" },
 
         // Twitter Card
-        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:card", content: "summary" },
         {
           name: "twitter:title",
-          content: "Ali Fawaz | Software Engineering Arm for Businesses",
+          content: "Tech FA | Your AI-Powered Software Factory",
         },
         {
           name: "twitter:description",
           content:
-            "A software engineer with 10 years building software and 3 years integrating AI systems. One person, not a company.",
+            "Every tool your business needs. Pay for tasks, not consulting hours.",
         },
-        { name: "twitter:image", content: "https://tech-fa.ca/ali-fawaz.jpg" },
+        { name: "twitter:image", content: "https://tech-fa.ca/new-logo-white.png" },
 
         // Additional SEO
         { name: "theme-color", content: "#0071E3" },

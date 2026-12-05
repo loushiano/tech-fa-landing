@@ -70,12 +70,12 @@ function page(options: {
           <a href="/#software-factory">Software Factory</a>
           <a href="/#solutions">Solutions</a>
           <a href="/#how-it-works">How It Works</a>
-          <a href="/#why-us">Why me</a>
+          <a href="/#why-us">Why Us</a>
           <a href="/blogs">Blog</a>
           <a href="/#contact">Contact</a>
         </nav>
       </div>
-      <a class="pill desktop-cta" href="/#contact">Work with me</a>
+      <a class="pill desktop-cta" href="/#contact">Work with us</a>
       <label class="nav-button" for="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
     </div>
     <nav class="mobile-nav" aria-label="Mobile">
@@ -83,10 +83,10 @@ function page(options: {
       <a href="/#software-factory">Software Factory</a>
       <a href="/#solutions">Solutions</a>
       <a href="/#how-it-works">How It Works</a>
-      <a href="/#why-us">Why me</a>
+      <a href="/#why-us">Why Us</a>
       <a href="/blogs">Blog</a>
       <a href="/#contact">Contact</a>
-      <a class="pill" href="/#contact">Work with me</a>
+      <a class="pill" href="/#contact">Work with us</a>
     </nav>
   </header>
   ${options.main}
@@ -94,7 +94,7 @@ function page(options: {
     <div class="footer-grid">
       <div>
         <div class="footer-brand"><img src="/new-logo-mark.png" alt="" width="256" height="256"><span class="brand-name">Tech FA</span></div>
-        <p>Ali Fawaz builds software with the newest AI technologies. Pricing is custom, based on your budget.</p>
+        <p>Tech FA builds the tools your business needs with the newest AI technologies. Changes cost pennies per task, not consulting fees.</p>
       </div>
       <div>
         <h2>Quick Links</h2>
@@ -103,7 +103,7 @@ function page(options: {
           <li><a href="/#software-factory">Software Factory</a></li>
           <li><a href="/#solutions">Solutions</a></li>
           <li><a href="/#how-it-works">How It Works</a></li>
-          <li><a href="/#why-us">Why me</a></li>
+          <li><a href="/#why-us">Why Us</a></li>
           <li><a href="/blogs">Blog</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
@@ -186,8 +186,8 @@ export function renderBlogDocument(post: GeneratedBlogPost): string {
       </div>
       <aside class="cta">
         <h2>Ready to Automate Your Workflows?</h2>
-        <p>Pricing is custom, based on your budget. I will not leave you hanging, and I will teach you how to monitor and maintain the system if you do not want to keep paying me.</p>
-        <a class="pill" href="/#contact">Work with me</a>
+        <p>We build the tools your business needs, then keep improving them for pennies per task. And if you'd rather run things yourself, we'll teach your team how to maintain them.</p>
+        <a class="pill" href="/#contact">Work with us</a>
       </aside>
     </article>
   </main>`,

@@ -34,7 +34,7 @@
             <NuxtLink
               class="text-sm font-medium text-foreground hover:text-primary transition"
               to="/#why-us"
-              >Why me</NuxtLink
+              >Why Us</NuxtLink
             >
             <NuxtLink
               class="text-sm font-semibold text-primary"
@@ -52,7 +52,7 @@
           <NuxtLink
             class="inline-flex items-center justify-center whitespace-nowrap transition-colors bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold"
             to="/#contact"
-            >Work with me</NuxtLink
+            >Work with us</NuxtLink
           >
         </div>
         <button
@@ -126,7 +126,7 @@
             class="text-sm font-medium text-foreground hover:text-primary transition py-2"
             to="/#why-us"
             @click="mobileMenuOpen = false"
-            >Why me</NuxtLink
+            >Why Us</NuxtLink
           >
             <NuxtLink
             class="text-sm font-semibold text-primary py-2"
@@ -144,7 +144,7 @@
             class="inline-flex items-center justify-center bg-primary text-primary-content hover:bg-primary-focus h-10 px-6 rounded-full text-sm font-semibold mt-2"
             to="/#contact"
             @click="mobileMenuOpen = false"
-            >Work with me</NuxtLink
+            >Work with us</NuxtLink
           >
         </nav>
       </div>
@@ -352,8 +352,8 @@
             <p
               class="text-sm text-muted-foreground leading-relaxed max-w-md"
             >
-              Ali Fawaz builds software with the newest AI technologies.
-              Pricing is custom, based on your budget.
+              Tech FA builds the tools your business needs with the newest AI
+              technologies. Changes cost pennies per task, not consulting fees.
             </p>
           </div>
 
@@ -392,7 +392,7 @@
                 <NuxtLink
                   to="/#why-us"
                   class="text-muted-foreground hover:text-primary transition"
-                  >Why me</NuxtLink
+                  >Why Us</NuxtLink
                 >
               </li>
               <li>

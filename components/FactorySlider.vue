@@ -167,7 +167,7 @@
             <a
               href="#contact"
               class="inline-flex items-center justify-center h-12 rounded-full px-8 bg-white text-primary-900 font-semibold hover:bg-primary-50 transition-colors"
-              >Tell me what you need</a
+              >Tell us what you need</a
             >
           </div>
         </template>
@@ -243,7 +243,7 @@ const slides = [
       { text: "Pay pennies", hl: true },
       { text: " for every change after." },
     ],
-    body: "I build the tools your business needs, then every addition or fix costs pennies per task, not consulting fees.",
+    body: "We build the tools your business needs, then every addition or fix costs pennies per task, not consulting fees.",
   },
   {
     id: "problem",
@@ -350,9 +350,9 @@ const slides = [
     theme: "dark",
     title: "Built around how you actually work",
     items: [
-      { title: "Understand", text: "I learn your business, your tools and where your time and money go." },
+      { title: "Understand", text: "We learn your business, your tools and where your time and money go." },
       { title: "Plan", text: "We agree on what to build first, based on what brings you the most value." },
-      { title: "Build", text: "I build the tools you need, tailored to your business." },
+      { title: "Build", text: "We build the tools you need, tailored to your business." },
       { title: "Keep improving", text: "Ask for any change or fix, and pay only a small fee per task." },
     ],
   },
@@ -367,7 +367,7 @@ const slides = [
       items: ["Request a quote and wait", "Pay by the consulting hour", "Minimum fees, even for small fixes", "Weeks before it’s done"],
     },
     new: {
-      label: "With Ali",
+      label: "With Tech FA",
       title: "Every change costs pennies",
       items: ["Just ask for what you need", "Pay a small fee per task", "Small fixes cost very little", "Done quickly"],
     },
@@ -395,11 +395,11 @@ const slides = [
     id: "next",
     kind: "cta",
     theme: "dark",
-    title: "Tell me what you need",
+    title: "Tell us what you need",
     items: [
       "A short call to understand your business and the tools you wish you had",
-      "I propose what to build first and the value it brings",
-      "I build it, and you keep improving it for pennies per task",
+      "We propose what to build first and the value it brings",
+      "We build it, and you keep improving it for pennies per task",
     ],
   },
 ];
